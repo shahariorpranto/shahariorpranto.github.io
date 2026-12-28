@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Site Office</title><link rel="canonical" href="https://shahariorpranto.com/site-office/"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><meta property="og:title" content="The Site Office | Shaharior Areej Pranto"><meta property="og:description" content="Six things that really happened on construction sites. You decide first, then you see what we did."><meta property="og:url" content="https://shahariorpranto.com/site-office/"><meta property="og:type" content="website"><meta property="og:image" content="https://shahariorpranto.com/img/work/try-office.webp"><meta name="description" content="Six things that really happened on construction sites. You decide first, then you see what we did.">
+<style>
+@font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(f/barlow-400.woff2) format("woff2")}
+@font-face{font-family:Barlow;font-weight:600 700;font-display:swap;src:url(f/barlow-600.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:700;font-display:swap;src:url(f/barlow-c700.woff2) format("woff2")}
+:root{color-scheme:light;--blue:#17406f;--deep:#0f2f55;--ply:#d8a868;--paper:#fff;--ink:#17212b;--org:#ff6410;--line:#8fb2d9}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;min-height:100%}
+body{background:var(--blue);color:#fff;font:400 18px/1.5 Barlow,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.02;margin:0;letter-spacing:-.005em}
+p,ul,ol{margin:0;padding:0}
+button,a{font:inherit;color:inherit}
+button{border:0;background:none;padding:0;text-align:start;cursor:pointer}
+svg{display:block;width:100%;height:auto}
+:focus-visible{outline:4px solid var(--org);outline-offset:3px}
+[tabindex="-1"]:focus{outline:none}
+[hidden]{display:none!important}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:8px 26px;border-radius:6px;background:var(--org);color:#1a0d04;font-weight:600;font-size:19px;text-decoration:none}
+.btn.line{background:none;color:#fff;box-shadow:inset 0 0 0 2px var(--line)}
+.wrap{max-width:1160px;margin:0 auto;padding-inline:18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+#hub .pic{background:linear-gradient(#d8a868 77%,#5b4632 77%)}
+#hub .pic svg{max-width:1160px;margin:0 auto}
+#hub .intro{padding-block:24px 8px;display:grid;gap:10px}
+#hub h1{font-size:clamp(52px,14vw,96px)}
+#hub .intro p{font-size:20px;line-height:1.4;max-width:34em}
+.wall{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px;padding:22px 18px 30px}
+.wall button{display:block;width:100%;height:100%;background:var(--paper);color:var(--ink);padding:8px 8px 14px;box-shadow:0 8px 18px rgba(4,16,32,.4);position:relative;transition:transform .15s}
+.wall li:nth-child(odd) button{transform:rotate(-1.200deg)}.wall li:nth-child(3n) button{transform:rotate(1.400deg)}
+.wall button:hover{transform:translateY(-3px)}
+.wall button::before{content:"";position:absolute;left:50%;top:-7px;width:16px;height:16px;border-radius:50%;background:var(--org);box-shadow:0 3px 0 #b83f00}
+.wall h2{font-size:clamp(22px,6vw,28px);margin-top:10px;padding-inline:4px}
+.wall small{display:block;font-size:15px;line-height:1.3;padding:4px 4px 0;color:#4a5763}
+.wall .seen::after{content:"";position:absolute;right:10px;bottom:12px;width:22px;height:11px;border:solid #13703a;border-width:0 0 5px 5px;transform:rotate(-45deg)}
+.wall .seen small{padding-right:34px}
+#hub .foot{padding-block:4px 34px;display:grid;gap:16px;justify-items:start}
+#hub .foot p{font-size:16px;color:#d5e2f0;max-width:44em}
+@media (min-width:760px){.wall{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 26px;padding-block:30px 36px}#hub .intro{grid-template-columns:auto 1fr;align-items:end;gap:36px;padding-top:32px}}
+</style>
+<main id="hub">
+  <div class="pic" id="room"></div>
+  <div class="wrap intro">
+    <h1 tabindex="-1">The Site Office</h1>
+    <p>Six things that really happened on my projects. You decide first. Then I tell you what we did.</p>
+  </div>
+  <ul class="wall wrap" id="wall"></ul>
+  <div class="wrap foot">
+    <button class="btn" id="end" type="button" hidden>See how you decided</button>
+    <p>All six stories are true. Names of clients and sums of money are left out on purpose. The other answers are choices to think about, not things that happened.</p>
+    <p>By <a href="https://shahariorpranto.com/">Shaharior Areej Pranto</a>, civil engineer and researcher. The stories are mine. Drawings and code were made with AI. Your answers stay on this device.</p>
+  </div>
+</main>
+
+<style>
+#story .bar{display:flex;align-items:center;justify-content:space-between;min-height:56px;background:var(--deep)}
+#story .bar button{min-height:56px;font-weight:600;display:flex;align-items:center;gap:10px}
+.part{display:grid;gap:0}
+.part .pic{background:var(--deep)}
+.part .txt{padding:24px 18px 30px}
+#story h1{font-size:clamp(40px,10.500vw,64px);margin-bottom:14px}
+.role{display:inline-block;background:var(--org);color:#1a0d04;font-weight:600;padding:3px 12px;border-radius:4px;margin-bottom:12px;font-size:17px}
+.txt p+p{margin-top:12px}
+.txt h2{font-size:clamp(28px,7.200vw,38px);margin:22px 0 12px}
+.opts{display:grid;gap:12px;list-style:none}
+.opts button{width:100%;background:var(--paper);color:var(--ink);border-radius:6px;padding:15px 16px;font-weight:600;font-size:19px;line-height:1.3;min-height:62px;box-shadow:0 5px 0 #0b2443}
+.opts button:active{transform:translateY(3px);box-shadow:0 2px 0 #0b2443}
+.opts button[aria-expanded] p{display:none;font-weight:400;font-size:18px;line-height:1.45;margin-top:8px}
+.opts button[aria-expanded=true] p{display:block}
+.opts .mine{box-shadow:0 0 0 4px var(--org),0 5px 0 4px #b83f00}
+.opts .tag{display:block;font-size:15px;color:#9a3b00;font-weight:600}
+#after{background:var(--paper);color:var(--ink)}
+#after .pic{background:#e8edf2}
+#after h2{margin-top:0}
+#after .big{font-size:clamp(30px,8vw,46px);line-height:1.08;margin:20px 0;color:var(--blue)}
+#after .q{background:#e3ecf6;border-radius:6px;padding:14px 16px;margin-bottom:22px}
+#after .q b{display:block;font-weight:600}
+#after .role{margin-bottom:0}
+@media (min-width:860px){
+ .part{grid-template-columns:1.150fr 1fr;align-items:center;max-width:1280px;margin:0 auto}
+ .part .pic{align-self:stretch;display:grid;align-items:center}
+ .part .txt{padding:34px 40px}
+ #story .now{min-height:calc(100vh - 56px)}
+}
+</style>
+<main id="story" hidden>
+  <div class="bar wrap" style="max-width:none"><button id="home" type="button"><svg style="width:14px" viewBox="0 0 14 24" aria-hidden="true"><path d="M12 2L3 12L12 22" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>The Site Office</button><span id="count"></span></div>
+  <section class="part now"><div class="pic" id="p0"></div><div class="txt">
+    <h1 id="title" tabindex="-1"></h1><p class="role" id="role"></p><div id="what"></div><h2 id="ask"></h2><ul class="opts" id="opts"></ul>
+  </div></section>
+  <div id="after" hidden><section class="part"><div class="pic" id="p1"></div><div class="txt">
+    <h2 id="really" tabindex="-1">What really happened</h2><div id="did"></div><p class="big" id="line"></p><p class="q"><b>The research question behind it</b><span id="q"></span></p><button class="btn" id="next" type="button"></button>
+  </div></section></div>
+</main>
+
+<style>
+#result .wrap{padding-block:34px 44px;display:grid;gap:26px;max-width:860px}
+#result h1{font-size:clamp(46px,12vw,80px)}
+.bars{display:grid;gap:14px}
+.bars div{display:grid;grid-template-columns:9.500em 1fr;gap:12px;align-items:center;font-weight:600}
+.bars i{display:grid;grid-template-columns:repeat(6,1fr);gap:5px}
+.bars s{height:34px;border-radius:4px;box-shadow:inset 0 0 0 2px var(--line)}
+.bars s.on{background:var(--org);box-shadow:none}
+#result .say{font-size:21px;line-height:1.45}
+#result .go{display:flex;flex-wrap:wrap;gap:12px}
+@media (max-width:460px){.bars div{grid-template-columns:1fr;gap:5px}}
+</style>
+<main id="result" hidden><div class="wrap">
+  <h1 tabindex="-1">How you decided</h1>
+  <div class="bars" id="bars"></div>
+  <p class="say" id="say"></p>
+  <p>There is no score. The same question comes back in all six stories: when things change faster than the plan, who gets to decide, and do they know enough to decide well? That is the question I want to research.</p>
+  <div class="go"><button class="btn" id="again" type="button">Play again</button><a class="btn line" href="https://shahariorpranto.com/#research">See my research</a></div>
+</div></main>
+
+<script src="scenes.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id);
+/* t: how the choice is made. a = alone, p = passed on, w = with the others */
+const ST = [
+ { id:'villa', name:'The villa that cracked', sub:'Is it the concrete?', role:'You are the geotechnical specialist',
+   what:['The house is almost new, and it is already cracking.', 'When a wall cracks, people suspect the concrete. The owner wants an answer, and every test costs money.'],
+   ask:'What do you do first?',
+   o:[['a','Repair the cracks now, so that the owner sees progress.','The wall would look better. But nobody would know why it cracked, and it could crack again.'],
+      ['w','Test the concrete and the soil. Agree every cost with the owner before you start.','This costs time and money at the start. After it, everybody talks about the same facts.'],
+      ['p','Send the owner back to the contractor who built the house.','The contractor may have to pay in the end. One side alone cannot settle why the wall cracked.']],
+   did:['I chose every point where we drilled, tested and took cores, and the owner knew what each test would cost before we did it.', 'The concrete was sound. The soil was wet and badly compacted, and it was sinking unevenly under the house. I explained this in front of the owner, the consultant and the contractor. After that, the talk turned to compensation.'],
+   line:'The wall was only the messenger. The mistake was underground.', q:'How does the knowledge of one expert become something the whole project can act on?' },
+ { id:'roof', name:'Stop the work', sub:'It is not in your contract.', role:'You lead the interior fit-out',
+   what:['You were hired to make the inside beautiful. Then the team looks up.', 'There are cracks in the top floor, and water is coming through. None of it is in your contract.'],
+   ask:'What do you do?',
+   o:[['p','Write it in the next report, and keep working until the owner answers.','The owner would know sooner or later. Until then, people work under a roof that nobody has checked.'],
+      ['a','Cover it and finish. The roof is not your job.','You would keep your date. The roof would stay as it is, above your crew.'],
+      ['w','Stop the work in that area, tell the owner, and bring in a structural engineer.','You lose time, and somebody has to pay for it. But nobody works under that roof.']],
+   did:['I stopped the work in that area, told the owner what could happen, and brought in a structural engineer.', 'The roof was propped, then repaired to the engineer’s design. The project ran late, and the owner carried the extra cost. Only when the roof was safe did we go back to the interior.'],
+   line:'Paint can hide a crack. It cannot hold up a roof.', q:'Who decides when a problem is in nobody’s contract?' },
+ { id:'pit', name:'The rule everybody knew', sub:'They still got hurt.', role:'You are the engineer on the job',
+   what:['The sides of a trial pit can collapse. Your technicians have been briefed, and they have understood.', 'Now you see a pattern in your site notes: requests for sick leave, for minor fractures. On several sites the safety steps are being skipped.'],
+   ask:'How do you react?',
+   o:[['w','Bring the team together and let them talk about what happened.','This takes them away from the site for a while. But now you hear why the steps are skipped.'],
+      ['p','Give the manager a list of names.','The manager would know. The technicians might learn to hide the next injury.'],
+      ['a','Give the same briefing again, louder and stricter.','They know the rule already. Hearing it again does not tell you why they skip it.']],
+   did:['My manager did not know, so I told him, and I brought the team back to the office. No lecture. Coffee.', 'They told each other what had happened to them out there, and only then did we go through the steps again. In the following weeks the injuries fell.'],
+   line:'A rule on paper is easy to skip. A colleague’s story is not.', q:'What makes people on construction projects speak up about problems early, and what keeps them silent?' },
+ { id:'glass', name:'The glass that did not fit', sub:'Tempered. It cannot be cut.', role:'You run the project',
+   what:['The glass for the house arrives, and it is the wrong size. It is tempered, so nobody can cut it on site.', 'The supplier made the mistake. But it is your project that has to go on.'],
+   ask:'What is your next move?',
+   o:[['p','Send the supplier a claim, and wait for the answer.','You may well be right. But the site stands still while the letters travel.'],
+      ['w','Meet the supplier’s engineers at the house, and change the order of the work.','It takes some trust on both sides. But the site keeps moving.'],
+      ['a','Order new glass from another supplier today.','It might come sooner. You would pay for glass twice, and start again with somebody you do not know.']],
+   did:['This risk was already in our contract, so there was nothing to fight about. We met the supplier’s engineers at the house, they saw the mistake, and they put it right at their own cost.', 'Meanwhile we turned the programme around and did the bathrooms and washing areas first. The client knew about every step.'],
+   line:'The glass came two weeks late. The house was two days late.', q:'How do project teams share decisions when a crisis leaves no time to ask the person at the top?' },
+ { id:'report', name:'Read it before you send it', sub:'AI wrote the first report.', role:'You lead the fit-out',
+   what:['An interior fit-out in Dhaka. The client follows everything closely and gets a report every week.', 'You go through the first one together with the client, before you hand it over. Technical details are wrong. AI has written all of it.'],
+   ask:'What do you say?',
+   o:[['a','“That was the software. We are sorry.”','It may even be true. But the client did not hire the software.'],
+      ['p','“From today, nobody in our team uses AI.”','A clear rule. But people might go on using it and stop talking about it.'],
+      ['w','“You are right. Let us look at how this happened.” Then you agree with the team how AI is used.','You have to stay calm in front of the client. In return, everybody learns from it.']],
+   did:['We stayed calm and used it to learn. The whole team felt responsible, but the one who sits in front of the client is me.', 'Since then we say openly what AI has done, and we check the work far more critically.'],
+   line:'AI can write the report. It cannot sign it.', q:'When AI does a part of the work, who decides, and who answers for it?' },
+ { id:'damp', name:'The damp wall', sub:'Do you say something?', role:'You are a worker on the team',
+   what:['The wall panel has just been fixed. Behind it, the wall is damp.', 'You have just seen it.'],
+   ask:'What do you do?',
+   o:[['w','Take a photo and post it in the project group.','It takes ten seconds, and everybody sees the same thing.'],
+      ['a','Take the panel off again yourself.','You may be right. But nobody else knows what you found, or why the wall is open.'],
+      ['p','Say nothing. The supervisor surely knows.','On another job somebody thought exactly this about new tiles in a slightly different shade. We laid part of that floor twice.']],
+   did:['A worker took a photo and posted it. The panel came off, the leak was fixed, and the wall was closed again before handover, at no extra cost to the client.', 'We have one rule: if you see it, post it. Nobody is blamed, and the site manager answers every photo.'],
+   line:'The cheapest repair is the one somebody dares to report.', q:'What changes when a problem can be reported with one photo, and who still stays silent?' }
+];
+const TAG = { a:'On your own', p:'Passed on', w:'With the others' };
+let picks = {}; try { picks = JSON.parse(localStorage.getItem('siteoffice.picks')) || {}; } catch {}
+const keep = () => { try { localStorage.setItem('siteoffice.picks', JSON.stringify(picks)); } catch {} };
+const para = a => a.map(x => `<p>${x}</p>`).join('');
+const left = () => ST.filter(s => picks[s.id] == null);
+let cur = null;
+
+$('room').innerHTML = SCENES.office();
+function hub() {
+  $('wall').innerHTML = ST.map(s => `<li><button type="button" id="s-${s.id}" class="${picks[s.id] != null ? 'seen' : ''}">${SCENES.svg(s.id, 0)}<h2>${s.name}</h2><small>${s.sub}</small></button></li>`).join('');
+  $('end').hidden = left().length > 0;
+}
+$('wall').addEventListener('click', e => { const b = e.target.closest('button'); if (b) location.hash = b.id.slice(2); });
+$('end').addEventListener('click', () => location.hash = 'result');
+
+function story(s) {
+  cur = s; const i = ST.indexOf(s);
+  $('count').textContent = `${i + 1} of ${ST.length}`; $('title').textContent = s.name; $('role').textContent = s.role;
+  $('what').innerHTML = para(s.what); $('ask').textContent = s.ask; $('p0').innerHTML = SCENES.svg(s.id, 0); $('p1').innerHTML = SCENES.svg(s.id, 1);
+  $('did').innerHTML = para(s.did); $('line').textContent = s.line; $('q').textContent = s.q;
+  options(); outcome();
+}
+function options() {
+  const s = cur, p = picks[s.id];
+  $('opts').innerHTML = s.o.map((o, i) => p == null ? `<li><button type="button" id="o${i}">${o[1]}</button></li>`
+    : `<li><button type="button" id="o${i}" class="${i === p ? 'mine' : ''}" aria-expanded="${i === p}">${i === p ? '<span class="tag">Your choice</span>' : ''}${o[1]}<p>${o[2]}</p></button></li>`).join('');
+}
+function outcome() {
+  $('after').hidden = picks[cur.id] == null; const n = left()[0];
+  $('next').textContent = n ? 'Next: ' + n.name : 'See how you decided';
+}
+$('opts').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return; const i = +b.id.slice(1);
+  if (picks[cur.id] == null) { picks[cur.id] = i; keep(); options(); outcome(); $('o' + i).focus({ preventScroll: true }); $('o' + i).scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); }
+  else b.setAttribute('aria-expanded', b.getAttribute('aria-expanded') !== 'true');
+});
+$('next').addEventListener('click', () => { const n = left()[0]; location.hash = n ? n.id : 'result'; });
+$('home').addEventListener('click', () => location.hash = '');
+
+function result() {
+  const c = { a:0, p:0, w:0 }; for (const s of ST) if (picks[s.id] != null) c[s.o[picks[s.id]][0]]++;
+  $('bars').innerHTML = ['w','a','p'].map(k => `<div><span>${TAG[k]}: ${c[k]}</span><i aria-hidden="true">${[...Array(6)].map((_, i) => `<s class="${i < c[k] ? 'on' : ''}"></s>`).join('')}</i></div>`).join('');
+  const m = Math.max(c.a, c.p, c.w), top = ['w','a','p'].filter(k => c[k] === m);
+  $('say').textContent = top.length > 1 ? 'You changed your way from story to story. On site that can be a strength, as long as the team knows which way you are using.'
+    : { a:'You like to act fast, on your own. That helps when there is no time. It is riskier when you do not have all the facts yet.',
+        p:'You often pass it on: to the contract, the manager or a rule. On paper that is clear and safe. On site it can be too slow.',
+        w:'You bring the people and the facts together first. It takes longer at the start. In these six stories it was our way too.' }[top[0]];
+}
+$('again').addEventListener('click', () => { picks = {}; keep(); location.hash = ''; });
+
+function route(first) {
+  const h = location.hash.slice(1), s = ST.find(s => s.id === h), v = s ? 'story' : h === 'result' && !left().length ? 'result' : 'hub';
+  for (const id of ['hub', 'story', 'result']) $(id).hidden = id !== v;
+  if (v === 'hub') hub(); else if (v === 'story') story(s); else result();
+  scrollTo(0, 0); if (first !== true) (v === 'story' ? $('title') : $(v).querySelector('h1')).focus({ preventScroll: true });
+}
+addEventListener('hashchange', route); route(true);
+}
+</script>
+</body>
+</html>
